@@ -23,7 +23,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 
 # cfg_path = os.path.join(os.path.dirname(__file__), "config.yaml")
-cfg_path = '/var/lit2425/jenga/GeneticPatchPruning/config/config.yaml'
+cfg_path = './config/config.yaml'
 print (f'Loading config from {cfg_path}')
 
 with open(cfg_path, "r") as f:
